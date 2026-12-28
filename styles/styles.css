@@ -1,0 +1,255 @@
+/* Override Bootstrap 5 Dark Theme Variables */
+[data-bs-theme="dark"] {
+  --bs-body-bg: #0f0f0f;
+  --bs-body-color: #f2f2f2;
+  --bs-secondary-color: #a6a6a6;
+  --bs-border-color: #262626;
+  --bs-warning: #ffc107;
+  --bs-warning-rgb: 255, 193, 7;
+}
+
+/* Base Page Behavior & Typography */
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #333333 #0f0f0f;
+}
+
+:root {
+  --bs-body-bg: #0f0f0f;
+  --bs-body-color: #f2f2f2;
+  --bs-border-color: #262626;
+}
+
+body {
+   background-color: #101002 !important;
+  color: #f2f2f2 !important;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip; 
+}
+
+
+/* Gold Highlight When Selecting Text */
+::selection {
+  background-color: #ffc107;
+  color: #0f0f0f;
+}
+
+/* Consistent Headings & Links */
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+a {
+  color: #ffc107;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #ffda6a;
+}
+
+/* Custom Dark Scrollbar (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e2e2e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffc107;
+}
+
+
+.studio-nav {
+  background-color: rgba(15, 15, 15, 0.92);
+  backdrop-filter: blur(8px);
+  --bs-navbar-color: #d4d4d4;
+  --bs-navbar-hover-color: #ffc107;
+  --bs-navbar-active-color: #ffc107;
+}
+
+.studio-nav .nav-link {
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+
+
+
+
+/* Overview description styling*/
+
+
+@media (min-width: 768px) {
+  .hero-card,
+  .hero-img {
+    height: 500px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-card {
+    min-height: 560px;
+  }
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+  .hero-overlay {
+    position: relative;
+  }
+}
+
+/* Dark gradient scrim so text stays readable over any photo */
+.hero-overlay {
+  background: linear-gradient(90deg, rgba(15, 15, 15, 0.88) 0%, rgba(15, 15, 15, 0.65) 100%);
+}
+
+.overview {
+  flex: 1.4;
+}
+
+.tools {
+  flex: 1;
+  background-color: rgba(15, 15, 15, 0.72);
+  backdrop-filter: blur(6px);
+  border-left: 4px solid #ffc107 !important;
+}
+
+.tools p {
+  letter-spacing: 0.12em;
+}
+
+.tools .list-group-numbered > .list-group-item::before {
+  color: #ffc107;
+  font-weight: 700;
+}
+
+
+/* Services */
+
+/* Outer section: subtle dark radial & linear gradient so it stands out from #0f0f0f */
+.Services {
+  background: radial-gradient(circle at top right, rgba(255, 193, 7, 0.08), transparent 45%),
+              linear-gradient(145deg, #171717 0%, #111111 100%);
+
+}
+
+/* Make both service columns equal width */
+.tatoo-sevices,
+.dreadlock-services {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-top: 3px solid #ffc107 !important;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tatoo-sevices:hover,
+.dreadlock-services:hover {
+  transform: translateY(-4px);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Custom gold bullet markers for the clean unstyled list */
+.Services ul li {
+  color: #e5e5e5;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.Services ul li::before {
+  content: "✦";
+  color: #ffc107;
+  font-size: 0.85rem;
+}
+
+/* End of Services section*/
+
+/*All work styling*/
+.work-img {
+  height: 190px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.work-img:hover {
+  transform: scale(1.02);
+  border-color: #ffc107 !important;
+}
+
+/* Strictly shows 3 rows (3 × 190px + 2 × 16px gaps = 602px) and hides anything beyond */
+.all-work {
+  max-height: 602px;
+  overflow: hidden;
+}
+
+
+/* Portfolio Filter Tabs (.nav-underline) */
+.portfolio .nav-underline {
+  --bs-nav-link-color: #a6a6a6;
+  --bs-nav-link-hover-color: #ffffff;
+  --bs-nav-underline-link-active-color: #ffc107;
+  --bs-nav-underline-border-width: 3px;
+}
+
+.portfolio .nav-underline .nav-link {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding-bottom: 0.65rem;
+  transition: color 0.2s ease;
+}
+
+/* Gallery Grid Items (<figure> & <img> injected by index.js) */
+.portfolio .all-work figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  border: 1px solid #2a2a2a;
+  background-color: #161616;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.portfolio .all-work figure:hover {
+  border-color: #ffc107;
+  box-shadow: 0 8px 24px rgba(255, 193, 7, 0.14);
+}
+
+.portfolio .all-work figure img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.portfolio .all-work figure:hover img {
+  transform: scale(1.06);
+}
+
+
+.Location h6 {
+  letter-spacing: 0.14em;
+}
+
+.visit-studio {
+  background: linear-gradient(145deg, #171717 0%, #111111 100%);
+  border-left: 4px solid #ffc107 !important;
+}
+
+footer a:hover {
+  color: #ffc107 !important;
+}
