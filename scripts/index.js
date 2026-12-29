@@ -9,23 +9,23 @@ tatooEl.classList.add('d-none');
 dreadlockEl.classList.add('d-none');
 
 
-let img1 = '../public/media/images/dreadlock1.jpeg';
-let img2 = '../public/media/images/dreadlock2.jpeg';
-let img3 = '../public/media/images/dreadlock3.jpeg';
-let img4 = '../public/media/images/dreadlock4.jpeg';
-let img5 = '../public/media/images/dreadlock5.jpeg';
-let img6 = '../public/media/images/dreadlock6.jpeg';
-let img7 = '../public/media/images/dreadlock7.jpeg';
-let img8 = '../public/media/images/tatoo1.jpeg';
-let img9 = '../public/media/images/tatoo2.jpeg';
-let img10 = '../public/media/images/tatoo3.jpeg';
-let img11 = '../public/media/images/tatoo4.jpeg';
-let img12 = '../public/media/images/tatoo5.jpeg';
-let img13 = '../public/media/images/tatoo6.jpeg';
+let img1 = '../public/media/images/dreadloks1.webp';
+let img2 = '../public/media/images/dreadloks2.webp';
+let img3 = '../public/media/images/dreadloks3.webp';
+let img4 = '../public/media/images/dreadloks4.webp';
+let img5 = '../public/media/images/dreadloks5.webp';
+let img6 = '../public/media/images/dreadlocks6.webp';
 
-const imagesList = [img1, img2, img5, img6, img7, img9, img11, img13];
-const tatooImages = [img8, img9, img10, img11, img12, img13];
-const dreadlockImages = [img1, img2, img3, img4, img5, img6, img7];
+let img8 = '../public/media/images/tatoo1.webp';
+let img9 = '../public/media/images/tattoo2.webp';
+let img10 = '../public/media/images/tatoo3.webp';
+let img11 = '../public/media/images/tatoo4.webp';
+let img12 = '../public/media/images/tatoo5.webp';
+
+
+const imagesList = [img1, img2, img5, img6, img9, img11];
+const tatooImages = [img8, img9, img10, img11, img12];
+const dreadlockImages = [img1, img2, img3, img4, img5, img6];
 
 // 1. Function to build and inject gallery cards into any container
 function renderGallery(images, container) {
